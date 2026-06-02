@@ -1,0 +1,95 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #ff007f 0%, #7928ca 35%, #00dfd8 100%);
+  color: #ffffff;
+}
+
+.app-main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.clock-card {
+  width: min(100%, 560px);
+  padding: 36px 32px;
+  border-radius: 30px;
+  /* background-color: rgba(10, 10, 25, 0.5);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37); */
+  background-color: #0d0b21;
+border: 1px solid #7928ca; /* Matches the middle gradient color */
+box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(1px);
+  text-align: center;
+}
+
+.clock-title {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.clock-title span:first-child {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+  color: #ffffff;
+}
+
+.clock-subtitle {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.clock-display {
+  display: grid;
+  gap: 16px;
+  align-items: center;
+  justify-items: center;
+}
+
+.clock-time {
+  font-size: clamp(2.6rem, 7vw, 4rem);
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  line-height: 0.95;
+  background: linear-gradient(90deg, #ffb347, #ff5f7a, #6f5bff, #2be3f7);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.clock-date {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.clock-note {
+  margin-top: 28px;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+strong {
+  color: #fff;
+}
+
+@media (max-width: 520px) {
+  .clock-card {
+    padding: 28px 22px;
+  }
+
+  .clock-time {
+    font-size: 3rem;
+  }
+}
